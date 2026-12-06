@@ -42,6 +42,8 @@ namespace VoiceMemo
             Directory.CreateDirectory(folder);
             headerLabel.Label = "Voice Memo";
             RefreshList();
+            GUIPropertyManager.SetProperty("#VoiceMemo.Count", files.Count.ToString());
+            GUIPropertyManager.SetProperty("#VoiceMemo.Recording", "false");
             statusLabel.Label = "REC: record/stop   OK: play   DELETE: delete   BACK: exit";
         }
 
