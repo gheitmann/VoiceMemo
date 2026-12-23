@@ -1,0 +1,399 @@
+{
+  "name": "VoiceMemo",
+  "id": "9c1e5a7d-2b4f-4d63-8a90-6f3c1d8b5e27",
+  "version": [
+    1,
+    0,
+    2,
+    0
+  ],
+  "author": "Backdrop project",
+  "homepage": "https://github.com/gheitmann/VoiceMemo",
+  "forum_page": "https://github.com/gheitmann/VoiceMemo",
+  "description": "Default",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "dist/VoiceMemo.dll",
+      "dest": "%Plugins%\\Windows\\VoiceMemo.dll"
+    },
+    {
+      "local": "Skins/Apollo/VoiceMemo.xml",
+      "dest": "%Skin%\\Apollo\\VoiceMemo.xml"
+    },
+    {
+      "local": "Skins/Backdrop/VoiceMemo.xml",
+      "dest": "%Skin%\\Backdrop\\VoiceMemo.xml"
+    },
+    {
+      "local": "Skins/Titan/VoiceMemo.xml",
+      "dest": "%Skin%\\Titan\\VoiceMemo.xml"
+    },
+    {
+      "local": "Skins/Generic/VoiceMemo.xml",
+      "dest": "%Skin%\\[DEFAULT]\\VoiceMemo.xml",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\VoiceMemo_panel.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\VoiceMemo_focus.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/VoiceMemo.xml",
+      "dest": "%Skin%\\aMPed\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/VoiceMemo.xml",
+      "dest": "%Skin%\\Ares\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/VoiceMemo.xml",
+      "dest": "%Skin%\\Athena\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/VoiceMemo.xml",
+      "dest": "%Skin%\\Avallanche\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/VoiceMemo.xml",
+      "dest": "%Skin%\\Avalon\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/VoiceMemo.xml",
+      "dest": "%Skin%\\Black & White 1080\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/VoiceMemo.xml",
+      "dest": "%Skin%\\Black Glass\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Black Glass\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/VoiceMemo.xml",
+      "dest": "%Skin%\\CLR\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/VoiceMemo.xml",
+      "dest": "%Skin%\\DefaultWideHD\\VoiceMemo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/VoiceMemo.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/VoiceMemo.xml",
+      "dest": "%Skin%\\Frames\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/VoiceMemo.xml",
+      "dest": "%Skin%\\LCARS\\VoiceMemo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\LCARS\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/VoiceMemo.xml",
+      "dest": "%Skin%\\Maya\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/VoiceMemo.xml",
+      "dest": "%Skin%\\MayaHD\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\MayaHD\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/VoiceMemo.xml",
+      "dest": "%Skin%\\mustayaluca\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/VoiceMemo.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\VoiceMemo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/VoiceMemo.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\VoiceMemo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/VoiceMemo.xml",
+      "dest": "%Skin%\\Reflex\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/VoiceMemo.xml",
+      "dest": "%Skin%\\StreamedMP\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/VoiceMemo.xml",
+      "dest": "%Skin%\\TITANIUS\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/VoiceMemo.xml",
+      "dest": "%Skin%\\Xface\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/VoiceMemo.xml",
+      "dest": "%Skin%\\XFactor\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/VoiceMemo.xml",
+      "dest": "%Skin%\\Xtreme\\VoiceMemo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/VoiceMemo_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\VoiceMemo_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/VoiceMemo_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\VoiceMemo_focus.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

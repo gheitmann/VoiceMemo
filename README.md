@@ -17,7 +17,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\VoiceMemo.dll` to `<MediaPortal>\plugins\windows`.
-3. The MPE1 installs the skin files and the generic fallback.
+3. The MPE1 installs skin files for all 26 selectable 1.39 skins with a generic
+   fallback for other installed skins.
 4. Enable **Voice Memo** in the plugins list.
 
 ## Keys
