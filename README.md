@@ -8,8 +8,8 @@ A clean-room AnyCPU WAV voice memo recorder for MediaPortal 1.
 - Play a selected memo
 - Delete a selected memo with confirmation
 - Recordings are stored in `Music\Voice Memos`
-- Backdrop, DefaultWideHD, Titan, Apollo and PureVisionHD skin files plus a
-  generic fallback for every other installed skin
+- The package ships only the plugin DLL; the window layout is maintained by
+  the skin projects
 
 ## Install
 
@@ -17,8 +17,9 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\VoiceMemo.dll` to `<MediaPortal>\plugins\windows`.
-3. The MPE1 installs skin files for all 26 selectable 1.39 skins with a generic
-   fallback for other installed skins.
+3. Use a skin that provides `VoiceMemo.xml` (Titan, DefaultWideHD and the
+   other maintained MediaPortal 1.39 skins do; third-party skins can add their
+   own layout using the control contract in `SKINNING.md`).
 4. Enable **Voice Memo** in the plugins list.
 
 ## Keys
@@ -39,6 +40,14 @@ default recording device.
 ```powershell
 .\build.ps1 -MediaPortalPath "C:\Program Files\Team MediaPortal\MediaPortal"
 ```
+
+The build writes `dist\VoiceMemo-1.0.3-AnyCPU.zip` and
+`dist\VoiceMemo-1.0.3.mpe1` plus SHA256 files.
+
+## Version
+
+- Package: `1.0.3` (the package ships only `Plugins\Windows\VoiceMemo.dll`,
+  no `%Skin%` files; the window layout is maintained in the skin projects)
 
 ## Licence
 
